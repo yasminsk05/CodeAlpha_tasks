@@ -1,0 +1,8 @@
+STOCK PORTFOLIO REPORT
+========================================
+Date: 01-01-2027 19:56:41
+
+META | Price: 600 | Quantity: 2 | Investment: 1200
+AWS | Price: 221.0 | Quantity: 5 | Investment: 1105.0
+
+Total Investment: 2305.00
